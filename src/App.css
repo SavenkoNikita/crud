@@ -1,0 +1,99 @@
+.App {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.loading, .error {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.loading {
+  background-color: #e0f7fa;
+  color: #00796b;
+}
+
+.error {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.notes-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+}
+
+.note-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #f9f9f9;
+}
+
+.note-content {
+  flex-grow: 1;
+  margin-right: 15px;
+  word-break: break-word;
+}
+
+.note-delete {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #999;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.note-delete:hover {
+  color: #f00;
+}
+
+.note-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.note-form input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.note-form input:disabled {
+  background-color: #f0f0f0;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
